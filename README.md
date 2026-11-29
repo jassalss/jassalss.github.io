@@ -1,1 +1,2 @@
-# jassalss.github.io
+# Portfolio
+Open index.html in a browser. Keep resume.pdf in the same folder. No dependencies or build process. To publish, upload these files to a GitHub Pages repository. The included original resume contains a phone number and email; review before publishing. Project descriptions are based on the supplied resume and publicly visible pinned GitHub repositories. Academic projects have no verified repository URLs. The full GitHub repository listing could not be retrieved.
